@@ -1,7 +1,6 @@
 Bitte einmal in ein Thema eintragen :)
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| AWS Backend | App (Labor) | App (Patient) | Label Printing | Patien Webseite |
+|---------------|-------------|---------------|----------------|-----------------|
+| Niklas T | Nicolas N | Nicolas S |  |  |
+| Tobias Göttel | Justin V | Kjell |  |  |
