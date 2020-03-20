@@ -1,0 +1,1 @@
+Nutzt das Wiki bitte um Wissen abzulegen - Fragen, Anmerkungen, Ideen bitte in den [Issues](https://github.com/1-011-c/meta/issues) oder in Slack diskutieren.
