@@ -1,3 +1,2 @@
 - [WirVsVirus GitHub Page](https://github.com/WirVsVirus)
 - [DevPost](https://devpost.com/software/1_011_c_infektionsfall-ubermittlung/joins/KvHYld6OFCSeHySpAQVVNA)
-- 
