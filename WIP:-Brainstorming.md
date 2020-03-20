@@ -14,34 +14,41 @@ CRUD-basiertes CoronaTestCase-Objekt
 falls Pärchen gebildet werden, dann sollte das bereits vorher im System abgelegt sein, um die Arbeit nicht den Ärzten aufzuerlegen
 
 Mögliche Technologien:
- - Swagger/Open API
- - 3 AWS Lambda: create, read, update
- - AWS DynamoDB Storage (Key/Value)
- - 1 AWS Lambda(?) Generierung Test case
- - AWS API Gateway (Routing von URL -> Lambda)
- - AWS SNS
- - AWS S3
+
+- Swagger/Open API
+- 3 AWS Lambda: create, read, update
+- AWS DynamoDB Storage (Key/Value)
+- 1 AWS Lambda(?) Generierung Test case
+- AWS API Gateway (Routing von URL -> Lambda)
+- AWS SNS
+- AWS S3
 
 ## Frontend
-Native REST-Client f. iOS, Android (bspw. mit https://flutter.dev/ realisiert), dedizierter Anwendung für jeden Clienten-Typ.
-Ressourcen
-QR-Plugin f. Flutter: https://pub.dev/packages/barcode_scan
-Label Printing
-Generiert UUID-Paare und legt CoronaTestCase-Objekte an
-Erzeugt PDF für Label-Druck
-Nutzt API Generierung Test-Case
+Native REST-Clients f. iOS & Android (bspw. mit https://flutter.dev/ realisiert). Jeweils eine dedizierte Anwendung für jeden Stakeholder.
 
-Patient
-Website (mit QR-Code Scan)
-SPA, API-Calls
-App mit Push Notification
-Labor
-Annahme: Sachbearbeiter hat UUID_Write vorliegen und Zugang zu Smartphone
+### Interessante Ressourcen
 
-Arzt/Testzentrum:
-    Aufkleberolle
-ein Aufkleber für Probe (geht ans Labor)
-ein Aufkleber an den Patienten        
+- QR-Plugin f. Flutter: https://pub.dev/packages/barcode_scan
+
+### Stakeholder: Label Printer
+
+- Generiert UUID-Paare und legt CoronaTestCase-Objekte an
+- Erzeugt PDF für Label-Druck
+- Nutzt API Generierung Test-Case
+
+### Stakeholder: Patient
+
+- Website (mit QR-Code Scan)
+- SPA, API-Calls
+- App mit Push Notification
+
+### Stakeholder: Labor
+
+> **Annahme:** Sachbearbeiter hat UUID_Write vorliegen und Zugang zu Smartphone
+
+### Stakeholder: Arzt/Testzentrum
+
+- Aufkleberolle: Ein Aufkleber für die Probe (geht ans Labor) und ein Aufkleber an den Patienten für den Abruf des Test-Ergebnisses.
 
 
 Zu Klären:
