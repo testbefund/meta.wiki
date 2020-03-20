@@ -1,1 +1,3 @@
-Welcome to the meta wiki!
+Willkommmen beim meta-Wiki! :tada: 
+
+* [Brainstorming-Dokument|brainstorming]
