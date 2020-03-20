@@ -1,3 +1,3 @@
 Willkommmen beim meta-Wiki! :tada: 
 
-* [Brainstorming-Dokument|brainstorming]
+* [[Brainstorming-Dokument|brainstorming]]
