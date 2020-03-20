@@ -2,8 +2,8 @@ Willkommmen beim Meta-Wiki! :tada:
 
 Bitte nutzt das Wiki um Informationen zu teilen oder aufzubewahren. Vielen Dank! :gift_heart: 
 
-* [[Brainstorming-Dokument|brainstorming]]
-* [Nützliche Links](https://github.com/1-011-c/meta/wiki/N%C3%BCtzliche-Links)
+* Das [[Brainstorming-Dokument|brainstorming]] letzer Nacht! :full_moon_with_face: 
+* [[Nützliche Links]]
 
 ### Verantwortlichkeiten
 
