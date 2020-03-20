@@ -5,9 +5,35 @@
 
 ## Verantwortlichkeiten
 
+### [Backend][backend]
 
-| [AWS Backend](https://github.com/1-011-c/meta/wiki/Brainstorming#backend) | [App (Labor)](https://github.com/1-011-c/meta/wiki/Brainstorming#stakeholder-labor) | [App (Patient)](https://github.com/1-011-c/meta/wiki/Brainstorming#stakeholder-patient) | [Label Printing](https://github.com/1-011-c/meta/wiki/Brainstorming#stakeholder-label-printer) | [Patient Webseite](https://github.com/1-011-c/meta/wiki/Brainstorming#stakeholder-patient) |
-|---------------|-------------|---------------|----------------|-----------------|
-| Niklas T | Nicolas N | Nicolas S |  |  |
-| Tobias Göttel | Justin V | Kjell |  |  |
+- Niklas T.
+- Tobias G.
 
+### [Frontend ID Issuer][id-issuer] (vormals Label-Printer)
+
+- :cat2:
+
+### [Frontend Laboratory][laboratory]
+
+- Nicolas N.
+- Justin V.
+
+### [Frontend Registration][registration] (vormals Ärzte/Testzentren)
+
+- :cat2:
+
+### [Frontend Patient][patient]
+
+- Nicolas S.
+- Kjell A.
+
+### Projektpflege
+
+- :cat2: 
+
+[backend]: https://github.com/1-011-c/backend
+[id-issuer]: https://github.com/1-011-c/frontend-id-issuer
+[registration]: https://github.com/1-011-c/frontend-registration
+[laboratory]: https://github.com/1-011-c/frontend-laboratory
+[patient]: https://github.com/1-011-c/frontend-patient
