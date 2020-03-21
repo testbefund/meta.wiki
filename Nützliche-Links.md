@@ -1,2 +1,3 @@
 - [WirVsVirus GitHub Page](https://github.com/WirVsVirus)
 - [DevPost](https://devpost.com/software/1_011_c_infektionsfall-ubermittlung/joins/KvHYld6OFCSeHySpAQVVNA)
+- [API Definition](https://1-011-c.github.io/meta/index.html)
