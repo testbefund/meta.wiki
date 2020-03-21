@@ -5,7 +5,7 @@ Bitte nutzt das Wiki um Informationen zu teilen oder aufzubewahren. Vielen Dank!
 * Das [[Brainstorming-Dokument|brainstorming]] letzer Nacht! :full_moon_with_face: 
 * [[Nützliche Links]]
 
-### Verantwortlichkeiten
+### Mögliche Verantwortlichkeitsbereiche
 
 #### [Backend][backend]
 
