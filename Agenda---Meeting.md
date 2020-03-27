@@ -6,6 +6,7 @@
 
 1. Agenda erstellt; Wer möchte weiter machen? (Justin V.)
 2. Vorschlag zum Ablauf, mögliche Themenpunkte ergänzt (Florian B.)
+3. Weiteres Vorgehen (Nutzung von Tools)
 
 ## Teilnehmer
 
@@ -24,6 +25,8 @@
 
 1. Wie sollen wir gemeinsam vorgehen, um unsere Stragie in den nächsten 3 Monaten zu erreichen? - florianb
 2. Sollen wir regelmäßige Entwicklungs-Zyklen einrichten?
+3. Welche Tools wollen wir für die Projektplanung nutzen?
+    - Discord? (Wenn ja, dann aufräumen)
 
 ### Product Owner / Anforderungen
 
