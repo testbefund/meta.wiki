@@ -1,7 +1,9 @@
 If you want to test out testbefund, you can plop up an instance (API + all 3 clients) with docker-compose (https://docs.docker.com/compose/).
 
+## Run with compose
+
 1. Create a docker-compose.yml and paste the following content into it:
-``
+```yaml
 version: '3.1'
 services:
   testbefund-db:
@@ -46,6 +48,12 @@ services:
       - 20310:80
 volumes:
   testbefund-db-data: {}
-``
+```
 2. Replace the <DB_PASSWORD> and <APP_PASSWORD> with seperate passwords.
 3. Run ``docker-compose up``
+
+## Try it!
+1. Go to http://localhost:20307 to create a test
+2. Use the lab-id from the created test to update the results @ http://localhost:20308
+    1. Credentials will be testbefund_admin and <APP_PASSWORD>
+3. Use the QR Code from 1. to open the test container in the read-UI
