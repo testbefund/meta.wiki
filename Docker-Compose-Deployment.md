@@ -53,7 +53,7 @@ volumes:
 3. Run ``docker-compose up``
 
 ## Try it!
-1. Go to http://localhost:20307 to create a test
-2. Use the lab-id from the created test to update the results @ http://localhost:20308
+1. Go to http://localhost:20308 to create a test
+2. Use the lab-id from the created test to update the results @ http://localhost:20309
     1. Credentials will be testbefund_admin and <APP_PASSWORD>
 3. Use the QR Code from 1. to open the test container in the read-UI
